@@ -1,0 +1,23 @@
+GALLANONGO, GILBERT B. | IV-BSIT B | ELEC 3 - N3
+ACTUAL NODE.JS EXECUTION OUTPUT - APPEND VERIFICATION
+
+> node index.js create append-verification.txt "Hello from Gilbert"
+File created: append-verification.txt
+
+> node index.js read append-verification.txt
+File name: append-verification.txt
+File content:
+Hello from Gilbert
+
+> node index.js update append-verification.txt " - appended text"
+File updated: append-verification.txt
+
+> node index.js read append-verification.txt
+File name: append-verification.txt
+File content:
+Hello from Gilbert - appended text
+
+> node index.js delete append-verification.txt
+File deleted: append-verification.txt
+
+PASS: original content preserved; new text appended; demo file cleaned up.

@@ -28,6 +28,8 @@ npm start
 
 Optional development mode: `npm run dev` (stop with Ctrl+C). Return to the root with `cd ../..`.
 
+[N1 written answers (PDF)](set1/n1-setup/N1_answers.pdf)
+
 ![Screenshot](set1/n1-setup/screenshots/03-n1-start.png)
 
 ### N2: Modular Calculator
@@ -58,9 +60,15 @@ node set1/n3-file-manager/index.js list
 node set1/n3-file-manager/index.js delete submission-demo.txt
 ```
 
-The `update` command appends text to existing content. Use a new demo filename to preserve existing examples. The original update screenshot predates this correction; replace it with a fresh run showing both the original and appended text.
+The `update` command appends text to existing content. Use a new demo filename to preserve existing examples.
 
 ![Screenshot](set1/n3-file-manager/screenshots/08-n3-list.png)
+
+Append verification (screenshot of the actual execution transcript):
+
+![Screenshot](set1/n3-file-manager/screenshots/07-n3-update.png)
+
+[Captured command output](set1/n3-file-manager/screenshots/07-n3-update-output.txt)
 
 ## Repository notes
 
