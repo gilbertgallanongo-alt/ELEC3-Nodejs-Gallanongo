@@ -1,0 +1,10 @@
+Full Name: GALLANONGO, GILBERT B.
+Section: IV-BSIT B
+Course: ELEC 3 - Node.js Programming
+Set: SET 1
+
+GitHub Repository:
+https://github.com/gilbertgallanongo-alt/ELEC3-Nodejs-Gallanongo
+
+Merged Pull Request:
+https://github.com/gilbertgallanongo-alt/ELEC3-Nodejs-Gallanongo/pull/1
