@@ -28,8 +28,6 @@ npm start
 
 Optional development mode: `npm run dev` (stop with Ctrl+C). Return to the root with `cd ../..`.
 
-[N1 written answers (PDF)](set1/n1-setup/N1_answers.pdf). Review these explanations and express them in your own words before submission.
-
 ![Screenshot](set1/n1-setup/screenshots/03-n1-start.png)
 
 ### N2: Modular Calculator
