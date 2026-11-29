@@ -64,11 +64,9 @@ The `update` command appends text to existing content. Use a new demo filename t
 
 ![Screenshot](set1/n3-file-manager/screenshots/08-n3-list.png)
 
-Append verification (screenshot of the actual execution transcript):
+Append verification in the VS Code terminal:
 
 ![Screenshot](set1/n3-file-manager/screenshots/07-n3-update.png)
-
-[Captured command output](set1/n3-file-manager/screenshots/07-n3-update-output.txt)
 
 ## Repository notes
 
