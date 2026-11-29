@@ -1,7 +1,9 @@
 # ELEC 3 - Node.js Programming
 
-**Student:** GALLANONGO, GILBERT B.  
-**Section:** IV-BSIT B  
+**Student:** GALLANONGO, GILBERT B.
+
+**Section:** IV-BSIT B
+
 **Submission branch:** `set-1`
 
 ## Set 1 activities
@@ -26,7 +28,7 @@ npm start
 
 Optional development mode: `npm run dev` (stop with Ctrl+C). Return to the root with `cd ../..`.
 
-[N1 answers status](set1/n1-setup/N1_answers.md): the original questions and answers were not available during repository verification; this item still requires completion against the instructor's activity sheet.
+[N1 written answers (PDF)](set1/n1-setup/N1_answers.pdf). Review these explanations and express them in your own words before submission.
 
 ![Screenshot](set1/n1-setup/screenshots/03-n1-start.png)
 
@@ -53,12 +55,12 @@ No dependency installation is required; this activity uses Node.js's built-in `f
 ```sh
 node set1/n3-file-manager/index.js create submission-demo.txt "Hello Node.js"
 node set1/n3-file-manager/index.js read submission-demo.txt
-node set1/n3-file-manager/index.js update submission-demo.txt "Updated content"
-node set1/n3-file-manager/index.js list files
+node set1/n3-file-manager/index.js update submission-demo.txt " - appended content"
+node set1/n3-file-manager/index.js list
 node set1/n3-file-manager/index.js delete submission-demo.txt
 ```
 
-The current CLI requires a filename argument for every command, so use the extra `files` argument with `list`. Create and update replace file contents; use a new demo filename to preserve existing examples.
+The `update` command appends text to existing content. Use a new demo filename to preserve existing examples. The original update screenshot predates this correction; replace it with a fresh run showing both the original and appended text.
 
 ![Screenshot](set1/n3-file-manager/screenshots/08-n3-list.png)
 

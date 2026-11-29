@@ -20,15 +20,18 @@ const fileName = process.argv[3];
 const content = process.argv[4];
 
 // Iwasan ang walang filename.
-if (!command || !fileName) {
+if (!command || (command !== "list" && !fileName)) {
     console.log("Usage:");
     console.log('node index.js create filename.txt "content"');
     console.log("node index.js read filename.txt");
+    console.log('node index.js update filename.txt "text to append"');
+    console.log("node index.js delete filename.txt");
+    console.log("node index.js list");
     process.exit(1);
 }
 
 // Siguraduhing filename lang ang gagamitin.
-const safeFileName = path.basename(fileName);
+const safeFileName = fileName ? path.basename(fileName) : "";
 const filePath = path.join(filesDirectory, safeFileName);
 
 if (command === "create") {
@@ -64,7 +67,8 @@ if (command === "create") {
         process.exit(1);
     }
 
-    fs.writeFileSync(filePath, content, "utf8");
+    // Append the new text while keeping the existing content.
+    fs.appendFileSync(filePath, content, "utf8");
     console.log(`File updated: ${safeFileName}`);
 
 } else if (command === "delete") {
@@ -100,4 +104,5 @@ if (command === "create") {
 
 } else {
     console.log("Error: Unknown command.");
+    process.exit(1);
 }
