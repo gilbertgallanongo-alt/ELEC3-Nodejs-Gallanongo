@@ -9,7 +9,6 @@ const http = require("http");
 
 const PORT = 8000;
 
-// Reuse the same HTML structure for every page.
 function createPage(title, content) {
     return `<!DOCTYPE html>
 <html lang="en">
@@ -20,11 +19,14 @@ function createPage(title, content) {
 <body>
     <header>
         <p>GALLANONGO, GILBERT B. | IV-BSIT B</p>
+
         <nav>
             <a href="/">Home</a> |
-            <a href="/about">About</a>
+            <a href="/about">About</a> |
+            <a href="/contact">Contact</a>
         </nav>
     </header>
+
     <main>
         <h1>${title}</h1>
         ${content}
@@ -40,16 +42,28 @@ const server = http.createServer((req, res) => {
 
     if (pathname === "/") {
         res.writeHead(200);
-        res.end(createPage("Home", "<p>Welcome to my Node.js server.</p>"));
+        res.end(createPage(
+            "Home",
+            "<p>Welcome to my Node.js server.</p>"
+        ));
     } else if (pathname === "/about") {
         res.writeHead(200);
         res.end(createPage(
             "About Me",
             "<p>I am Gilbert Gallanongo, a BSIT student from IV-BSIT B.</p>"
         ));
+    } else if (pathname === "/contact") {
+        res.writeHead(200);
+        res.end(createPage(
+            "Contact",
+            "<p>You may contact me through our class group chat.</p>"
+        ));
     } else {
         res.writeHead(404);
-        res.end(createPage("Page not found", "<p>This page does not exist.</p>"));
+        res.end(createPage(
+            "Page not found",
+            "<p>Error 404: The requested page does not exist.</p>"
+        ));
     }
 });
 
