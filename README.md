@@ -1,4 +1,4 @@
-# ELEC 3 - Node.js Programming
+﻿# ELEC 3 - Node.js Programming
 
 **Student:** GALLANONGO, GILBERT B.
 
@@ -73,3 +73,56 @@ Append verification in the VS Code terminal:
 Each activity has its own `screenshots/` directory. npm dependencies are installed locally and excluded by the root `.gitignore`, along with `.env` and OS junk files. The original 10 commits are retained unchanged; submission documentation and cleanup are added in a new commit.
 
 
+
+## Set 2 activities
+
+Run each server in a separate terminal from the repository root. These activities use Node.js built-in modules and need no additional dependencies.
+
+| Activity | Run | Base URL |
+| --- | --- | --- |
+| N4: Basic HTTP Server | `node set2/n4-server/index.js` | http://localhost:8000 |
+| N5: Students REST API | `node set2/n5-api/index.js` | http://localhost:8001 |
+| N6: Middleware and API Testing | `node set2/n6-middleware/index.js` | http://localhost:8002 |
+
+N4 provides `/`, `/about`, `/contact`, and a 404 response for unknown pages. [N4 screenshots](set2/n4-server/screenshots/).
+
+### N5 and N6 API requests
+
+Use Postman or Thunder Client. Run the requests in this order, using port 8001 for N5 or 8002 for N6:
+
+| Method | Endpoint | Expected status |
+| --- | --- | --- |
+| GET | `/api/students` | 200 |
+| GET | `/api/students/1` | 200 |
+| POST | `/api/students` | 201 |
+| PUT | `/api/students/4` | 200 |
+| DELETE | `/api/students/4` | 200 |
+
+POST JSON body:
+
+```json
+{"name":"Ana Reyes","section":"IV-BSIT B"}
+```
+
+PUT JSON body:
+
+```json
+{"name":"Ana Marie Reyes","section":"IV-BSIT B"}
+```
+
+Data is stored in memory. Restart the server to restore the three sample students and make the next created ID 4. Missing students return 404; invalid JSON or required fields return 400.
+
+[N5 screenshots](set2/n5-api/screenshots/).
+
+### N6 middleware evidence
+
+The logger prints `[date/time] METHOD /requested/url` before routing. `jsonMiddleware` sets `Content-Type: application/json; charset=utf-8`, then calls `next()` so the route handler can send the response.
+
+[Written middleware explanation](set2/n6-middleware/N6_answers.docx).
+
+![N6 GET all](set2/n6-middleware/screenshots/01-get-all.png)
+![N6 GET one](set2/n6-middleware/screenshots/02-get-one.png)
+![N6 POST](set2/n6-middleware/screenshots/03-post.png)
+![N6 PUT](set2/n6-middleware/screenshots/04-put.png)
+![N6 DELETE](set2/n6-middleware/screenshots/05-delete.png)
+![N6 request logger](set2/n6-middleware/screenshots/06-logger.png)
