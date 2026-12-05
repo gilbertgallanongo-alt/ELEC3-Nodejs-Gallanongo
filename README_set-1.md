@@ -71,3 +71,5 @@ Append verification in the VS Code terminal:
 ## Repository notes
 
 Each activity has its own `screenshots/` directory. npm dependencies are installed locally and excluded by the root `.gitignore`, along with `.env` and OS junk files. The original 10 commits are retained unchanged; submission documentation and cleanup are added in a new commit.
+
+
