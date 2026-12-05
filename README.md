@@ -72,9 +72,54 @@ Append verification in the VS Code terminal:
 
 Each activity has its own `screenshots/` directory. npm dependencies are installed locally and excluded by the root `.gitignore`, along with `.env` and OS junk files. The original 10 commits are retained unchanged; submission documentation and cleanup are added in a new commit.
 
+## Set 2 Activities
 
+Submission branch: `set-2`
 
-## Set 2 activities
+| Activity | Folder | Description |
+| --- | --- | --- |
+| N4 | [HTTP Server](set2/n4-server/) | Home, about, contact, and 404 routes |
+| N5 | [REST API](set2/n5-api/) | Students API with CRUD operations |
+| N6 | [Middleware](set2/n6-middleware/) | Logger and JSON middleware with API tests |
+
+### Run N4
+
+```sh
+node set2/n4-server/index.js
+```
+
+Open [http://localhost:8000](http://localhost:8000).
+
+![N4](set2/n4-server/screenshots/01-home.png)
+
+### Run N5
+
+```sh
+node set2/n5-api/index.js
+```
+
+API: [http://localhost:8001/api/students](http://localhost:8001/api/students)
+
+![N5](set2/n5-api/screenshots/01-get-all.png)
+
+### Run N6
+
+```sh
+node set2/n6-middleware/index.js
+```
+
+API: [http://localhost:8002/api/students](http://localhost:8002/api/students)
+
+![N6](set2/n6-middleware/screenshots/01-get-all.png)
+
+Use Postman or Thunder Client for API requests.
+
+N5 and N6 data resets when the server restarts.
+
+Stop each server using Ctrl+C.
+
+### Additional API examples and middleware evidence
+
 
 Run each server in a separate terminal from the repository root. These activities use Node.js built-in modules and need no additional dependencies.
 
